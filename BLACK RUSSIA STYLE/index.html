@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <meta name="description" content="BILDS RUSSIA — уникальный RPG-проект, где ты сам выбираешь свой путь">
+    <meta name="theme-color" content="#ff0000">
+    <title>BILDS RUSSIA | Играй в Россию с бонусами на своем телефоне</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Хедер -->
+<header class="header">
+    <div class="container header__container">
+
+<div class="burger-container">
+    <div class="burger" id="burgerBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <div class="burger-dropdown" id="burgerDropdown">
+        <ul>
+            <li><a href="#">Главная</a></li>
+            <li><a href="#">Играть</a></li>
+            <li><a href="#">Форум</a></li>
+            <li><a href="#">Галерея</a></li>
+            <li><a href="#">Пополнение</a></li>
+        </ul>
+    </div>
+</div>
+            <!-- МЕНЮ -->
+            <nav class="nav" id="navMenu">
+                <ul class="nav__list" style="width: 500px; margin-left: 700px; margin-top: 20px;">
+                    <li class="nav__item"><a href="#about" class="nav__link">ГЛАВНАЯ</a></li>
+                    <li class="nav__item"><a href="#f" class="nav__link">ИГРАТЬ</a></li>
+                    <li class="nav__item"><a href="#gallery" class="nav__link">ФОРУМ</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">ГАЛЕРЕЯ</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__buttons desktop-buttons">
+                <button class="btn btn--pay">
+                <i class="fab fa-dollar-sign"></i> ПОПОЛНЕНИЕ
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Герой секция -->
+     <section class="hero" style="background-image: url('images/herop');">
+        <div class="container hero__container">
+            <div class="hero__content">
+                <h1 class="hero__title">НАЧНИТЕ ИГРУ НА <span>BILDS RUSSIA</span></h1>
+                <p class="hero__descr">Твоя история начинается именно здесь. Стань тем, кем захочешь — без правил, без границ.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- О проекте -->
+<section class="about" id="about">
+    <div class="about__overlay"></div>
+    <div class="container about__container">
+        <h2 class="about__title">Твой путь — <span>твои правила</span></h2>
+        <p class="about__descr">Стань королём преступного мира или легендарным стражем порядка. Собирай команду, захватывай территории, раскрывай заговоры. Здесь нет правильных решений — есть только твой выбор.</p>
+        <div class="about__buttons">
+            <button class="btn btn--bandit">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 18L9 12L15 6" stroke="#ff0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                ПУТЬ ВНЕ ЗАКОНА
+            </button>
+            <button class="btn btn--law">
+                ПУТЬ ЗА ЗАКОН
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M9 18L15 12L9 6" stroke="#ff0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+</section>
+
+    <!-- Галерея -->
+<!-- ========== СЛАЙДЕР ГАЛЕРЕЯ ========== -->
+<section class="gallery">
+    <div class="container">
+        <h2 class="gallery__title">ИГРОВОЙ <span>ПРОЦЕСС</span></h2>
+        
+        <div class="slider-container">
+            <button class="slider-arrow prev" id="sliderPrev">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 18L9 12L15 6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+
+            <div class="slider-frame">
+                <div class="slider-track" id="sliderTrack">
+                    <div class="slider-slide"><img src="images/galerey1.png" alt="Image 1"></div>
+                    <div class="slider-slide"><img src="images/galerey2.png" alt="Image 2"></div>
+                    <div class="slider-slide"><img src="images/galerey3.png" alt="Image 3"></div>
+                    <div class="slider-slide"><img src="images/galerey4.png" alt="Image 4"></div>
+                    <div class="slider-slide"><img src="images/galerey5.png" alt="Image 5"></div>
+                </div>
+            </div>
+
+            <button class="slider-arrow next" id="sliderNext">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none">
+                    <path d="M9 18L15 12L9 6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+
+        <div class="slider-dots" id="sliderDots"></div>
+    </div>
+</section>
+
+<!-- СЕКЦИЯ СКАЧИВАНИЯ С ФОНОМ -->
+<section class="download" style="background-image: url('images/start-bi.png'); background-size: cover; background-position: center;">
+    <div class="container download__container">
+        <h2 class="download__title">Скачай <span>наш лаунчер</span> и начни играть!</h2>
+        <p class="download__descr">Чтобы начать играть на нашем проекте. Достаточно нужно скачать наш официальный лаунчер, который сам установит все необходимые компоненты игры.</p>
+        <button class="btn btn--download-lg" id="downloadBtn">Скачать с сайта</button>
+        <p class="download__note">Требуется Android 6.1 и выше</p>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <!-- Верхняя часть с логотипом -->
+        <div class="footer__top">
+            <div class="footer__logo">
+                <img src="images/bildsicon.png" alt="Logo" class="footer__icon">
+                <div class="footer__logo-text">
+                    <span class="logo__tops">BILDS</span>
+                    <span class="logo__bottoms">RUSSIA</span>
+                </div>
+            </div>
+
+            <p class="footer__text">
+                Игра бесплатная и не требует денежных средств. Однако в игре предусмотрена возможность приобретения внутриигровых предметов, валюты, игровых статусов для наиболее разнообразного геймплея на наших серверах.
+            </p>
+        </div>
+
+        <!-- ИКОНКИ СОЦСЕТЕЙ -->
+        <div class="footer__social">
+            <a href="https://t.me/bildsrussia" target="_blank" class="social-icon" id="social-tg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.6-1.38-.97-2.23-1.56-.99-.69-.35-1.07.22-1.69.15-.15 2.71-2.48 2.76-2.69.01-.03.02-.14-.05-.2-.07-.06-.18-.04-.26-.02-.11.02-1.86 1.18-5.25 3.47-.5.34-.95.51-1.35.5-.44-.01-1.3-.25-1.93-.46-.78-.25-1.4-.38-1.35-.81.03-.22.33-.45.91-.68 3.57-1.55 5.95-2.57 7.15-3.06 3.4-1.38 4.11-1.62 4.57-1.62.1 0 .33.02.48.15.13.11.16.27.18.42.01.09.01.18-.01.28z" fill="white"/>
+                </svg>
+            </a>
+            <a href="https://youtube.com/@bildsrussia" target="_blank" class="social-icon" id="social-yt">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <path d="M21.593 7.203c-.23-.858-.984-1.612-1.842-1.842C18.062 5 12 5 12 5s-6.062 0-7.751.361c-.858.23-1.612.984-1.842 1.842C2 8.875 2 12 2 12s0 3.125.407 4.797c.23.858.984 1.612 1.842 1.842C5.938 19 12 19 12 19s6.062 0 7.751-.361c.858-.23 1.612-.984 1.842-1.842C22 15.125 22 12 22 12s0-3.125-.407-4.797zM10 15.125v-6.25L15 12l-5 3.125z" fill="white"/>
+                </svg>
+            </a>
+            <a href="https://vk.com/bildsrussia" target="_blank" class="social-icon" id="social-vk">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <path d="M21.579 6.855c.14-.465 0-.805-.663-.805h-2.193c-.558 0-.813.295-.953.62 0 0-1.115 2.719-2.695 4.482-.51.51-.743.673-1.021.673-.139 0-.34-.163-.34-.628V6.855c0-.558-.162-.805-.63-.805h-3.46c-.35 0-.558.26-.558.511 0 .535.79.659.872 2.166v3.275c0 .715-.13.845-.41.845-.743 0-2.55-2.728-3.624-5.846-.21-.605-.422-.843-.983-.843H5.069c-.65 0-.78.295-.78.62 0 .582.744 3.47 3.466 7.29 1.814 2.617 4.372 4.03 6.7 4.03 1.396 0 1.568-.313 1.568-.853v-1.966c0-.65.138-.78.604-.78.344 0 .93.172 2.304 1.502 1.568 1.568 1.828 2.27 2.71 2.27h2.193c.65 0 .976-.313.79-1.185-.205-.64-.943-1.568-1.92-2.666-.53-.625-1.325-1.298-1.568-1.635-.338-.465-.24-.673 0-1.088 0 0 2.777-3.914 3.065-5.242z" fill="white"/>
+                </svg>
+            </a>
+        </div>
+
+        <!-- Нижняя часть с копирайтом и ссылками -->
+        <div class="footer__bottom">
+            <div class="footer__copyright">
+                Copyright © 2026 Bilds Russia. Все права защищены.
+            </div>
+            <div class="footer__links">
+                <a href="#" class="footer__link">ДОГОВОР ОФЕРТЫ</a>
+                <span class="footer__separator">|</span>
+                <a href="#" class="footer__link">ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    (function() {
+        var burger = document.getElementById('burgerBtn');
+        var dropdown = document.getElementById('burgerDropdown');
+
+        if (!burger || !dropdown) return;
+
+        burger.addEventListener('click', function(e) {
+            e.stopPropagation();
+            burger.classList.toggle('active');
+            dropdown.classList.toggle('active');
+        });
+
+        // Закрыть при клике на ссылку
+        var links = dropdown.querySelectorAll('a');
+        for (var i = 0; i < links.length; i++) {
+            links[i].addEventListener('click', function() {
+                burger.classList.remove('active');
+                dropdown.classList.remove('active');
+            });
+        }
+
+        // Закрыть при клике вне меню
+        document.addEventListener('click', function(e) {
+            if (dropdown.classList.contains('active') && !dropdown.contains(e.target) && !burger.contains(e.target)) {
+                burger.classList.remove('active');
+                dropdown.classList.remove('active');
+            }
+        });
+    })();
+</script>
+<script>
+    // СЛАЙДЕР
+    const track = document.getElementById('sliderTrack');
+    const slides = document.querySelectorAll('.slider-slide');
+    const prevBtn = document.getElementById('sliderPrev');
+    const nextBtn = document.getElementById('sliderNext');
+    const dotsContainer = document.getElementById('sliderDots');
+
+    let currentIndex = 0;
+    let slideCount = slides.length;
+
+    // СОЗДАЁМ ТОЧКИ
+    function createDots() {
+        dotsContainer.innerHTML = '';
+        for (let i = 0; i < slideCount; i++) {
+            const dot = document.createElement('div');
+            dot.classList.add('dot');
+            if (i === currentIndex) dot.classList.add('active');
+            dot.addEventListener('click', () => goToSlide(i));
+            dotsContainer.appendChild(dot);
+        }
+    }
+
+    // ПЕРЕКЛЮЧЕНИЕ НА ОПРЕДЕЛЁННЫЙ СЛАЙД
+    function goToSlide(index) {
+        if (index < 0) index = 0;
+        if (index >= slideCount) index = slideCount - 1;
+        currentIndex = index;
+        track.style.transform = `translateX(-${currentIndex * 100}%)`;
+        
+        // ОБНОВЛЯЕМ АКТИВНУЮ ТОЧКУ
+        document.querySelectorAll('.dot').forEach((dot, i) => {
+            dot.classList.toggle('active', i === currentIndex);
+        });
+    }
+
+    // СЛЕДУЮЩИЙ СЛАЙД
+    function nextSlide() {
+        if (currentIndex < slideCount - 1) {
+            goToSlide(currentIndex + 1);
+        }
+    }
+
+    // ПРЕДЫДУЩИЙ СЛАЙД
+    function prevSlide() {
+        if (currentIndex > 0) {
+            goToSlide(currentIndex - 1);
+        }
+    }
+
+    // НАВЕШИВАЕМ ОБРАБОТЧИКИ
+    if (prevBtn && nextBtn && track) {
+        prevBtn.addEventListener('click', prevSlide);
+        nextBtn.addEventListener('click', nextSlide);
+        createDots();
+    }
+</script>
+
+
+
+</body>
+</html>
